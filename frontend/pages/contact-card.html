@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Doctor Contact Cards</title>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #eef7ff;
+    }
+
+    /* FIXED HEADER */
+
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(135deg, #dee7eb, #00b4d8);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      z-index: 1000;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .header h1 {
+      font-size: 36px;
+      letter-spacing: 1px;
+    }
+
+    .header p {
+      margin-top: 8px;
+      font-size: 16px;
+    }
+
+    /* PAGE SECTION */
+
+    .page {
+      padding: 150px 40px 60px;
+      min-height: 100vh;
+    }
+
+    /* GRID */
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    /* CARD */
+
+    .doctor-card {
+      background: white;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+
+    .doctor-card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* TOP */
+
+    .card-top {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+
+    .hospital-name {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .doctor-image img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .doctor-name {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .doctor-role {
+      margin-top: 5px;
+      font-size: 15px;
+    }
+
+    /* BOTTOM */
+
+    .card-bottom {
+      padding: 22px;
+    }
+
+    .info {
+      display: flex;
+      align-items: center;
+      background: #f4faff;
+      padding: 12px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .info i {
+      color: #0077b6;
+      width: 35px;
+      font-size: 18px;
+    }
+
+    .info-text {
+      color: #333;
+      font-size: 15px;
+    }
+
+    /* SOCIAL */
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .social-icons a {
+      width: 42px;
+      height: 42px;
+      background: #0077b6;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #00b4d8;
+      transform: scale(1.1);
+    }
+
+    /* PAGE DIVIDER */
+
+    .divider {
+      width: 100%;
+      height: 6px;
+      background: linear-gradient(to right, #0077b6, #00b4d8);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FIXED HEADER -->
+
+  <div class="header">
+
+    <h1>Doctor Contact Card</h1>
+
+    <p>
+      Professional Medical Contact Information
+    </p>
+
+    <nav
+      style="margin-top:14px;font-size:15px;line-height:2;"
+      aria-label="Main"
+    >
+      <a href="home.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Home</a>
+      <a href="routine.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Routine</a>
+      <a href="features.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Features</a>
+      <a href="Dashboard.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Dashboard</a>
+      <a href="login.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Login</a>
+      <a href="register.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Register</a>
+      <a href="contact-card.html" style="color:#fff;text-decoration:none;font-weight:600;margin:0 8px">Contact</a>
+    </nav>
+
+  </div>
+
+  <!-- PAGE 1 -->
+
+  <section class="page">
+
+    <div class="card-container">
+
+      <!-- CARD 1 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            City Care Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img
+              src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=400&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Raj Sharma
+          </div>
+
+          <div class="doctor-role">
+            Cardiologist
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, MD</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9876543210</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Indore, MP</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Apollo Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Priya Verma
+          </div>
+
+          <div class="doctor-role">
+            Neurologist
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, DM</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9876500000</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Bhopal</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DIVIDER -->
+
+  <div class="divider"></div>
+
+  <!-- PAGE 2 -->
+
+  <section class="page">
+
+    <div class="card-container">
+
+      <!-- CARD 3 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Medanta Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Aman Gupta
+          </div>
+
+          <div class="doctor-role">
+            Orthopedic
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, MS</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9822334455</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Delhi</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Sunshine Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Neha Singh
+          </div>
+
+          <div class="doctor-role">
+            Pediatrician
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, DCH</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9988776655</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Mumbai</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PAGE 3 ================= -->
+
+  <section class="page">
+
+    <div class="card-container">
+
+      <!-- CARD 5 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Max Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Karan Mehta
+          </div>
+
+          <div class="doctor-role">
+            Dentist
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">BDS, MDS</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9123456789</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Pune</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 6 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Global Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Simran Kaur
+          </div>
+
+          <div class="doctor-role">
+            Skin Specialist
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, DDVL</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9345678912</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Chandigarh</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PAGE 4 ================= -->
+
+  <section class="page">
+
+    <div class="card-container">
+
+      <!-- CARD 7 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            Fortis Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=800&auto=format&fit=crop">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Vivek Joshi
+          </div>
+
+          <div class="doctor-role">
+            Surgeon
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, MS Surgery</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9870011223</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Hyderabad</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 8 -->
+
+      <div class="doctor-card">
+
+        <div class="card-top">
+
+          <div class="hospital-name">
+            LifeCare Hospital
+          </div>
+
+          <div class="doctor-image">
+            <img
+              src="https://c8.alamy.com/comp/W49DGC/confident-indian-male-young-doctor-standing-with-his-arms-crossed-W49DGC.jpg">
+          </div>
+
+          <div class="doctor-name">
+            Dr. Anjali Rao
+          </div>
+
+          <div class="doctor-role">
+            Gynecologist
+          </div>
+
+        </div>
+
+        <div class="card-bottom">
+
+          <div class="info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="info-text">MBBS, MD</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-phone"></i>
+            <div class="info-text">+91 9988112233</div>
+          </div>
+
+          <div class="info">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="info-text">Bangalore</div>
+          </div>
+
+          <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>

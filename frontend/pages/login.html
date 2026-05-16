@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare Login</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    (function () {
+      if (location.protocol === 'file:') {
+        document.addEventListener('DOMContentLoaded', function () {
+          var n = document.createElement('div');
+          n.setAttribute('role', 'alert');
+          n.style.cssText =
+            'margin:12px auto;max-width:720px;padding:12px 14px;background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;font:14px/1.5 system-ui,sans-serif;color:#92400e;';
+          n.innerHTML =
+            'This HTML file is not wired to the mediTrack API. <strong>Use the React app:</strong> open a terminal, run <code>cd frontend</code> then <code>npm run dev</code>, open the URL it prints (often <code>http://localhost:5173</code>), and use <strong>Login</strong> there. Start the API on port <code>5055</code> (see the project README).';
+          document.body.insertBefore(n, document.body.firstChild);
+        });
+        return;
+      }
+      var path = (location.pathname || '').replace(/\\/g, '/');
+      if (path.indexOf('login.html') !== -1) {
+        location.replace(location.origin + '/login');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <p style="text-align:center;margin-bottom:16px;font-size:14px">
+    <a href="home.html" style="color:#1e40af">← Back to home</a>
+  </p>
+
+  <div class="container">
+
+ <!-- Doctor Login -->
+<div class="card doctor-card">
+  <h2>🩺 Doctor Login</h2>
+
+  <input type="email" placeholder="Doctor Email">
+  <input type="password" placeholder="Password">
+
+  <button>Login as Doctor</button>
+
+  <div class="login-link">
+      Don't have an account? 
+      <a href="register.html">register Here</a>
+    </div>
+</div>
+
+    <div class="right-section">
+
+
+
+      <!-- Patient Login -->
+<div class="card patient-card">
+    <h2>🙎🏻‍♂️ Patient Login</h2>
+  
+    <input type="email" placeholder="Patient Email">
+    <input type="password" placeholder="Password">
+  
+    <button>Login as Patient</button>
+  
+    <div class="login-link">
+        Don't have an account? 
+        <a href="register.html">register Here</a>
+      </div>
+  </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

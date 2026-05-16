@@ -1,0 +1,41 @@
+.site-nav {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.site-nav__link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 10px;
+}
+
+.site-nav__link:hover {
+  text-decoration: underline;
+}
+
+.site-nav__link--active {
+  text-decoration: underline;
+}
+
+.site-nav--on-dark .site-nav__link {
+  color: #fff;
+}
+
+.site-nav--on-dark .site-nav__link:hover,
+.site-nav--on-dark .site-nav__link--active {
+  text-decoration: underline;
+  opacity: 0.95;
+}
+
+.site-nav--routine .site-nav__link {
+  color: #60a5fa;
+}
+
+.site-nav--routine .site-nav__link:hover,
+.site-nav--routine .site-nav__link--active {
+  color: #93c5fd;
+  text-decoration: underline;
+}

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Medication Monitoring System</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f8fafc;
+      color:#1e293b;
+    }
+
+    /* Navbar */
+
+    .navbar{
+      width:100%;
+      padding:18px 8%;
+      background:#0f172a;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#38bdf8;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:60px 8%;
+      background:linear-gradient(to right,#dbeafe,#ffffff,#dcfce7);
+      gap:40px;
+    }
+
+    .hero-text{
+      width:50%;
+    }
+
+    .hero-text h1{
+      font-size:55px;
+      line-height:1.2;
+      margin-bottom:20px;
+      color:#0f172a;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      color:#475569;
+      line-height:1.8;
+      margin-bottom:30px;
+    }
+
+    .hero-buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:14px 28px;
+      border:none;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+      font-size:16px;
+    }
+
+    .login-btn{
+      background:#2563eb;
+      color:white;
+    }
+
+    .login-btn:hover{
+      background:#1d4ed8;
+    }
+
+    .register-btn{
+      background:#16a34a;
+      color:white;
+    }
+
+    .register-btn:hover{
+      background:#15803d;
+    }
+
+    .hero-image{
+      width:45%;
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:100%;
+      max-width:500px;
+    }
+
+    /* Features */
+
+    .features{
+      padding:80px 8%;
+      background:white;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:42px;
+      margin-bottom:50px;
+      color:#0f172a;
+    }
+
+    .feature-container{
+      display:flex;
+      flex-direction:column;
+      gap:35px;
+    }
+
+    .feature-card{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:30px;
+      background:#ffffff;
+      border-radius:25px;
+      padding:35px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .feature-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .feature-text{
+      width:60%;
+    }
+
+    .feature-text h2{
+      font-size:32px;
+      margin-bottom:15px;
+    }
+
+    .feature-text p{
+      color:#475569;
+      line-height:1.8;
+      margin-bottom:18px;
+    }
+
+    .feature-text ul{
+      padding-left:20px;
+      color:#334155;
+      line-height:1.9;
+    }
+
+    .feature-image{
+      width:35%;
+      text-align:center;
+    }
+
+    .feature-image img{
+      width:100%;
+      max-width:260px;
+    }
+
+    /* Colors */
+
+    .purple{
+      border-left:10px solid #9333ea;
+    }
+
+    .purple h2{
+      color:#7e22ce;
+    }
+
+    .green{
+      border-left:10px solid #16a34a;
+    }
+
+    .green h2{
+      color:#15803d;
+    }
+
+    .blue{
+      border-left:10px solid #2563eb;
+    }
+
+    .blue h2{
+      color:#1d4ed8;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:22px;
+      margin-top:60px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:900px){
+
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text{
+        width:100%;
+      }
+
+      .hero-image{
+        width:100%;
+      }
+
+      .hero-text h1{
+        font-size:40px;
+      }
+
+      .feature-card{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .feature-text{
+        width:100%;
+      }
+
+      .feature-image{
+        width:100%;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar">
+
+    <div class="logo">
+      IMMS
+    </div>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="routine.html">Routine</a>
+      <a href="features.html">Features</a>
+      <a href="Dashboard.html">Dashboard</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="contact-card.html">Contact</a>
+    </div>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Intelligent Medication Monitoring System
+      </h1>
+
+      <p>
+        Smart healthcare platform that helps patients and doctors
+        manage medicines, reminders, prescriptions and emergency alerts
+        with intelligent monitoring features.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn login-btn" href="login.html">Login</a>
+        <a class="btn register-btn" href="register.html">Register</a>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png">
+
+    </div>
+
+  </section>
+
+  <!-- Features -->
+
+  <section class="features">
+
+    <h1 class="section-title">
+      Selected Features
+    </h1>
+
+    <div class="feature-container">
+
+      <!-- Feature 1 -->
+
+      <div class="feature-card purple">
+
+        <div class="feature-text">
+
+          <h2>
+            🔔 Smart Do Not Disturb Mode Bypass
+          </h2>
+
+          <p>
+            Critical medicine alerts will ring even when phone is in
+            silent or DND mode for emergency medicines.
+          </p>
+
+          <ul>
+            <li>High priority medicine notifications</li>
+            <li>Silent mode bypass alert system</li>
+            <li>Alarm sound + vibration support</li>
+            <li>Critical medicines can be marked separately</li>
+          </ul>
+
+        </div>
+
+        <div class="feature-image">
+
+          <img src="https://cdn-icons-png.flaticon.com/512/1827/1827392.png">
+
+        </div>
+
+      </div>
+
+      <!-- Feature 2 -->
+
+      <div class="feature-card green">
+
+        <div class="feature-text">
+
+          <h2>
+            📝 Doctor Notes Section
+          </h2>
+
+          <p>
+            Doctors can add important instructions and notes for patients
+            regarding medicines and treatments.
+          </p>
+
+          <ul>
+            <li>Medicine-wise doctor instructions</li>
+            <li>Edit and delete notes</li>
+            <li>Easy patient guidance</li>
+            <li>Firebase / Local Database support</li>
+          </ul>
+
+        </div>
+
+        <div class="feature-image">
+
+          <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png">
+
+        </div>
+
+      </div>
+
+      <!-- Feature 3 -->
+
+      <div class="feature-card blue">
+
+        <div class="feature-text">
+
+          <h2>
+            📞 Doctor Contact Card
+          </h2>
+
+          <p>
+            Store doctor details securely and contact them quickly
+            during emergency situations.
+          </p>
+
+          <ul>
+            <li>Save doctor phone number</li>
+            <li>Clinic and hospital details</li>
+            <li>WhatsApp and call support</li>
+            <li>Emergency quick access</li>
+          </ul>
+
+        </div>
+
+        <div class="feature-image">
+
+          <img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+    © 2026 Intelligent Medication Monitoring System | All Rights Reserved
+  </footer>
+
+</body>
+</html>

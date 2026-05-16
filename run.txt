@@ -1,0 +1,74 @@
+mediTrack — how to run the project
+====================================
+
+Prerequisites
+-------------
+- Node.js 18+ and npm
+- Python 3.11+ (3.13 is fine) with pip
+
+
+1) Backend (FastAPI) — port 5055
+---------------------------------
+From the repo root:
+
+  cd backend
+  python3 -m venv .venv
+  source .venv/bin/activate          # Windows: .venv\Scripts\activate
+  pip install -r requirements.txt
+  uvicorn app.main:app --reload --host 127.0.0.1 --port 5055
+
+Leave this terminal running. The API creates SQLite tables (e.g. meditrack.db) on first use.
+
+Optional: Twilio SMS — export TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_FROM_NUMBER before uvicorn (see ROUTINE_MODULE_SETUP.md).
+
+
+2) Frontend (React + Vite) — dev server with API proxy
+------------------------------------------------------
+Open a second terminal:
+
+  cd frontend
+  npm install
+  npm run dev
+
+Then open the URL Vite prints (usually http://localhost:5173).
+
+The dev server proxies /api to http://127.0.0.1:5055, so the backend must be running first.
+
+Routine page: http://localhost:5173/routine  (path may vary; use in-app navigation to “Routine”.)
+
+
+3) Run API + web together (optional)
+------------------------------------
+If the backend venv exists at backend/.venv as above:
+
+  cd frontend
+  npm install
+  npm run dev:full
+
+This starts Vite and uvicorn together (see frontend/package.json).
+
+
+4) Production-style (API serves built SPA)
+------------------------------------------
+After backend and frontend deps are installed:
+
+  cd frontend
+  npm run build
+
+  cd ../backend
+  source .venv/bin/activate
+  uvicorn app.main:app --host 127.0.0.1 --port 5055
+
+Open http://127.0.0.1:5055 — FastAPI serves frontend/dist when present.
+
+
+5) Routine / Firebase (optional)
+--------------------------------
+Fill frontend/.env with VITE_FIREBASE_* keys (see ROUTINE_MODULE_SETUP.md).
+Running npm install / npm run dev / npm run build regenerates public/firebase-messaging-sw.js from .env.
+
+
+Troubleshooting
+---------------
+- “API errors” on Routine: ensure uvicorn is on 5055 and you ran npm run dev (proxy) or npm run build (same-origin).
+- npm run dev:full fails on Python: create backend/.venv and pip install -r backend/requirements.txt first.

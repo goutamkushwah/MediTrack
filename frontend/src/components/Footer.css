@@ -1,0 +1,14 @@
+.app-footer {
+  background: var(--color-footer);
+  color: rgba(248, 250, 252, 0.95);
+  text-align: center;
+  padding: 22px;
+  padding-bottom: max(22px, env(safe-area-inset-bottom, 0px));
+  margin-top: 60px;
+  transition: var(--transition-theme);
+}
+
+.app-footer--rounded {
+  margin-top: 30px;
+  border-radius: 15px;
+}

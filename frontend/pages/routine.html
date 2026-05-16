@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>mediTrack Daily Routine</title>
+
+  <link rel="stylesheet" href="../css/routine.css">
+  <style>
+    .site-nav{text-align:center;margin-bottom:24px;font-size:15px;line-height:2}
+    .site-nav a{color:#60a5fa;text-decoration:none;font-weight:600;margin:0 10px}
+    .site-nav a:hover{text-decoration:underline}
+  </style>
+</head>
+
+<body>
+
+<nav class="site-nav" aria-label="Main">
+  <a href="home.html">Home</a>
+  <a href="routine.html">Routine</a>
+  <a href="features.html">Features</a>
+  <a href="Dashboard.html">Dashboard</a>
+  <a href="login.html">Login</a>
+  <a href="register.html">Register</a>
+  <a href="contact-card.html">Contact</a>
+</nav>
+
+<div class="container">
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <div>
+
+      <h1>Patient Daily Routine</h1>
+
+      <p>
+        Personalized routine according to patient disease
+      </p>
+
+    </div>
+
+    <div class="disease-icon" id="diseaseIcon">
+      💉
+    </div>
+
+  </div>
+
+  <!-- PATIENT CARD -->
+
+  <div class="patient-card">
+
+    <div class="patient-info">
+
+      <div class="info-box">
+
+        <span>Patient Name</span>
+
+        <h2 id="patientName">
+          Rahul Sharma
+        </h2>
+
+      </div>
+
+      <div class="info-box">
+
+        <span>Disease</span>
+
+        <h2 id="patientDisease">
+          Diabetes
+        </h2>
+
+      </div>
+
+      <div class="info-box">
+
+        <span>Age</span>
+
+        <h2 id="patientAge">
+          52 Years
+        </h2>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SELECT DISEASE -->
+
+  <div class="select-box">
+
+    <label>Select Disease</label>
+
+    <select id="diseaseSelect">
+
+      <option value="Diabetes">
+        Diabetes
+      </option>
+
+      <option value="BP">
+        Blood Pressure
+      </option>
+
+      <option value="Asthma">
+        Asthma
+      </option>
+
+    </select>
+
+  </div>
+
+  <!-- ROUTINES -->
+
+  <div id="routineContainer"></div>
+
+  <!-- FOOTER -->
+
+  <div class="footer-card">
+
+    <h2>
+      Smart Reminder System 🔔
+    </h2>
+
+    <p>
+      mediTrack alerts patients at medicine time and tracks
+      whether medicine was taken or missed.
+    </p>
+
+  </div>
+
+</div>
+
+<script src="../js/routine.js"></script>
+
+</body>
+</html>

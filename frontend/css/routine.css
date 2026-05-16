@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b12;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 42px;
+}
+
+.header p {
+  color: #999;
+  margin-top: 10px;
+}
+
+.disease-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 25px;
+  background: linear-gradient(to right,#3b82f6,#06b6d4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+}
+
+.patient-card {
+  background: #151520;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 25px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.patient-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.info-box span {
+  color: #999;
+  font-size: 14px;
+}
+
+.info-box h2 {
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+.select-box {
+  margin-bottom: 30px;
+}
+
+.select-box label {
+  display: block;
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+.select-box select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 15px;
+  background: #151520;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.1);
+  font-size: 16px;
+}
+
+.routine-card {
+  background: #151520;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 25px;
+  padding: 25px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.time-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  background: linear-gradient(to right,#8b5cf6,#3b82f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.task h3 {
+  font-size: 22px;
+}
+
+.task p {
+  margin-top: 8px;
+  color: #999;
+}
+
+.done-btn {
+  border: none;
+  padding: 14px 25px;
+  border-radius: 15px;
+  background: linear-gradient(to right,#10b981,#059669);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.done-btn:hover {
+  transform: scale(1.05);
+}
+
+.footer-card {
+  margin-top: 50px;
+  padding: 35px;
+  border-radius: 25px;
+  background: linear-gradient(
+    to right,
+    rgba(139,92,246,0.2),
+    rgba(59,130,246,0.2)
+  );
+  border: 1px solid rgba(139,92,246,0.2);
+}
+
+.footer-card h2 {
+  font-size: 30px;
+}
+
+.footer-card p {
+  margin-top: 15px;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+@media(max-width:768px){
+
+  .header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .routine-card {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .done-btn {
+    width: 100%;
+  }
+}

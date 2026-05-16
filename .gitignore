@@ -1,0 +1,31 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+
+# Credentials / keys
+*.pem
+*.key
+credentials.json
+serviceAccount*.json
+firebase-adminsdk*.json
+
+# --- Python backend ---
+backend/.venv/
+backend/venv/
+**/__pycache__/
+*.py[cod]
+backend/meditrack.db
+backend/var/
+
+# --- Node frontend ---
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,89 @@
+.account-session {
+  box-sizing: border-box;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-card);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.account-session__title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-header);
+  letter-spacing: -0.02em;
+}
+
+.account-session__hint {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.account-session--guest .account-session__guest-text {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.account-session__link {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-accent-strong);
+  text-decoration: none;
+}
+
+.account-session__link:hover {
+  text-decoration: underline;
+}
+
+.account-session__grid {
+  margin: 0;
+  display: grid;
+  gap: 12px 20px;
+}
+
+@media (min-width: 520px) {
+  .account-session__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.account-session__row {
+  margin: 0;
+}
+
+.account-session__row dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.account-session__row dd {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+/* —— layout: dashboard (full width band under topbar) —— */
+.account-session--dashboard {
+  margin-bottom: 22px;
+}
+
+/* —— layout: routine —— */
+.account-session--routine {
+  margin-bottom: 20px;
+}
+
+[data-theme='dark'] .account-session__title {
+  color: #f8fafc;
+}

@@ -1,0 +1,128 @@
+:root {
+  color-scheme: light;
+  --color-bg-page: #f8fafc;
+  --color-bg-card: #ffffff;
+  --color-bg-muted: #f1f5f9;
+  --color-bg-subtle: #f8fafc;
+  --color-bg-input: #ffffff;
+  --color-text: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+  --color-header: #0f172a;
+  --color-accent: #38bdf8;
+  --color-accent-strong: #2563eb;
+  --color-border: #e2e8f0;
+  --color-navbar: #0f172a;
+  --color-footer: #0f172a;
+  --color-badge-bg: #ccfbf1;
+  --color-badge-text: #0f766e;
+  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-card: 0 10px 28px rgba(15, 23, 42, 0.08);
+  --radius-lg: 18px;
+  --transition-theme: background-color 0.28s ease, color 0.22s ease,
+    border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg-page: #0c1222;
+  --color-bg-card: #151d2e;
+  --color-bg-muted: #1e293b;
+  --color-bg-subtle: #1a2332;
+  --color-bg-input: #1e293b;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+  --color-header: #f8fafc;
+  --color-accent: #38bdf8;
+  --color-accent-strong: #60a5fa;
+  --color-border: #334155;
+  --color-navbar: #0a0f18;
+  --color-footer: #0a0f18;
+  --color-badge-bg: rgba(45, 212, 191, 0.15);
+  --color-badge-text: #5eead4;
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 36px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 14px 44px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: var(--color-bg-page);
+  color: var(--color-text);
+  transition: var(--transition-theme);
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Demo mode (VITE_DEMO=true) — used on Dashboard + Routine */
+.demo-mode-banner {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  background: rgba(37, 99, 235, 0.1);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.demo-mode-banner strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.98rem;
+  color: var(--color-accent-strong);
+}
+
+.demo-mode-banner p {
+  margin: 0;
+}
+
+.demo-mode-banner code {
+  font-size: 0.85em;
+}

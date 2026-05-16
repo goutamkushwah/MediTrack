@@ -1,0 +1,31 @@
+{
+  "database": "meditrack_routine",
+  "collections": {
+    "medications": {
+      "description": "Optional Mongo mirror of routine_medication SQL rows",
+      "document": {
+        "_id": "ObjectId",
+        "patient_id": 1,
+        "disease": "Diabetes | BP | Asthma",
+        "name": "string",
+        "dosage": "string",
+        "time_ampm": "9:00 AM",
+        "weekdays": [0, 1, 2, 3, 4, 5, 6],
+        "created_at": "ISODate",
+        "updated_at": "ISODate"
+      }
+    },
+    "alarm_events": {
+      "description": "Mirror of routine_alarm_event",
+      "document": {
+        "_id": "ObjectId",
+        "patient_id": 1,
+        "medication_id": 12,
+        "action": "fired | taken | snooze | dismiss | vision_auto | missed_ping",
+        "detail": "string",
+        "created_at": "ISODate"
+      }
+    }
+  },
+  "notes": "Shipped APIs use SQLModel tables routine_medication and routine_alarm_event. Swap the FastAPI repository layer to Motor when MONGODB_URI is configured."
+}

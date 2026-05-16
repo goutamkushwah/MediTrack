@@ -1,0 +1,107 @@
+.register-form-wrap {
+  width: 100%;
+  max-width: 450px;
+  background: var(--color-bg-card);
+  padding: 35px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border);
+  transition: var(--transition-theme);
+}
+
+.register-form-wrap h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--color-header);
+}
+
+.register-form__label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.register-form__select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  background: var(--color-bg-input);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: var(--transition-theme);
+}
+
+.register-form__select:focus {
+  outline: none;
+  border-color: var(--color-accent-strong);
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  font-size: 15px;
+  background: var(--color-bg-input);
+  color: var(--color-text);
+  transition: var(--transition-theme);
+}
+
+.register-form input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.register-form input:focus {
+  outline: none;
+  border-color: var(--color-accent-strong);
+}
+
+.register-form__error {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  background: color-mix(in srgb, #ef4444 12%, transparent);
+  color: #b91c1c;
+  border: 1px solid color-mix(in srgb, #ef4444 35%, transparent);
+}
+
+.register-form__submit-wrap {
+  width: 100%;
+  margin-top: 22px;
+  padding-top: 4px;
+}
+
+.register-form__submit-wrap .btn {
+  width: 100%;
+}
+
+.register-form-wrap__login-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.register-form-wrap__login-link a {
+  color: var(--color-accent-strong);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-form-wrap__login-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-form-wrap {
+    padding: clamp(22px, 5vw, 28px) clamp(16px, 4vw, 22px);
+  }
+}

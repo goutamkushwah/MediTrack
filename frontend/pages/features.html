@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicine Reminder App Features</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f8fafc;
+      padding:30px;
+      color:#1e293b;
+    }
+
+    .site-nav{
+      text-align:center;
+      margin-bottom:24px;
+      font-size:15px;
+      line-height:2;
+    }
+
+    .site-nav a{
+      color:#2563eb;
+      text-decoration:none;
+      font-weight:600;
+      margin:0 10px;
+    }
+
+    .site-nav a:hover{
+      text-decoration:underline;
+    }
+
+    .main-title{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      border-radius:20px;
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    .subtitle{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:18px;
+      color:#475569;
+    }
+
+    /* Feature Box */
+
+    .feature-box{
+      background:white;
+      border-radius:25px;
+      padding:30px;
+      margin-bottom:35px;
+      display:flex;
+      justify-content:space-between;
+      gap:30px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+      flex-wrap:wrap;
+    }
+
+    .left-section{
+      flex:2;
+    }
+
+    .right-section{
+      flex:1;
+    }
+
+    .feature-number{
+      width:60px;
+      height:60px;
+      border-radius:15px;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:28px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .purple{
+      background:#9333ea;
+    }
+
+    .green{
+      background:#16a34a;
+    }
+
+    .blue{
+      background:#2563eb;
+    }
+
+    .feature-title{
+      font-size:34px;
+      margin-bottom:15px;
+    }
+
+    .purple-text{
+      color:#7e22ce;
+    }
+
+    .green-text{
+      color:#15803d;
+    }
+
+    .blue-text{
+      color:#1d4ed8;
+    }
+
+    .feature-description{
+      background:#f1f5f9;
+      padding:15px;
+      border-radius:12px;
+      margin-bottom:20px;
+      font-size:17px;
+      line-height:1.7;
+    }
+
+    .details-title{
+      font-size:24px;
+      margin-bottom:15px;
+    }
+
+    ul{
+      padding-left:22px;
+      line-height:2;
+      color:#334155;
+      margin-bottom:25px;
+    }
+
+    .work-flow{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    .step{
+      background:#f8fafc;
+      padding:18px;
+      border-radius:15px;
+      text-align:center;
+      width:150px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .step-icon{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    .mobile-preview{
+      text-align:center;
+      margin-bottom:25px;
+    }
+
+    .mobile-preview img{
+      width:220px;
+    }
+
+    .benefits{
+      background:#f8fafc;
+      padding:20px;
+      border-radius:18px;
+      margin-bottom:20px;
+    }
+
+    .benefits h3{
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .benefits p{
+      margin-bottom:12px;
+      line-height:1.7;
+    }
+
+    .tech-used{
+      background:#f8fafc;
+      padding:20px;
+      border-radius:18px;
+    }
+
+    .tech-used h3{
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .tech-used p{
+      line-height:1.8;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      margin-top:30px;
+      background:#0f172a;
+      color:white;
+      border-radius:15px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:900px){
+
+      .feature-box{
+        flex-direction:column;
+      }
+
+      .main-title{
+        font-size:28px;
+      }
+
+      .feature-title{
+        font-size:26px;
+      }
+
+      .step{
+        width:100%;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main">
+    <a href="home.html">Home</a>
+    <a href="routine.html">Routine</a>
+    <a href="features.html">Features</a>
+    <a href="Dashboard.html">Dashboard</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="contact-card.html">Contact</a>
+  </nav>
+
+  <h1 class="main-title">
+    MEDICINE REMINDER APP – SELECTED FEATURES
+  </h1>
+
+  <p class="subtitle">
+    These features make the app smarter, more reliable and more useful for patients.
+  </p>
+
+  <!-- Feature 1 -->
+
+  <div class="feature-box">
+
+    <div class="left-section">
+
+      <div class="feature-number purple">1</div>
+
+      <h2 class="feature-title purple-text">
+        SMART DO NOT DISTURB MODE BYPASS
+      </h2>
+
+      <div class="feature-description">
+        Critical medicine alerts phone ke silent / DND mode me bhi ring karte hain.
+      </div>
+
+      <h3 class="details-title">DETAILS</h3>
+
+      <ul>
+        <li>Critical medicine ke liye high priority notification use hoga.</li>
+        <li>Phone silent ya DND mode me bhi alert ring karega.</li>
+        <li>Loud alarm sound + vibration support.</li>
+        <li>User critical medicines ko alag mark kar sakta hai.</li>
+      </ul>
+
+      <h3 class="details-title">HOW IT WORKS</h3>
+
+      <div class="work-flow">
+
+        <div class="step">
+          <div class="step-icon">💊</div>
+          User marks medicine as Critical
+        </div>
+
+        <div class="step">
+          <div class="step-icon">⏰</div>
+          Reminder time trigger hota hai
+        </div>
+
+        <div class="step">
+          <div class="step-icon">🔕</div>
+          DND mode bypass hota hai
+        </div>
+
+        <div class="step">
+          <div class="step-icon">🔔</div>
+          High priority alert ring karta hai
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="right-section">
+
+      <div class="mobile-preview">
+        <img src="https://cdn-icons-png.flaticon.com/512/3652/3652191.png">
+      </div>
+
+      <div class="benefits">
+
+        <h3 class="purple-text">BENEFITS</h3>
+
+        <p>🔔 Important medicine miss nahi hoti</p>
+        <p>🛡 Patient safety increase hoti hai</p>
+        <p>⭐ App normal apps se alag feel hota hai</p>
+
+      </div>
+
+      <div class="tech-used">
+
+        <h3 class="purple-text">TECH USED</h3>
+
+        <p>
+          Android Notification Channel (High Priority)
+          + Alarm Manager API
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Feature 2 -->
+
+  <div class="feature-box">
+
+    <div class="left-section">
+
+      <div class="feature-number green">2</div>
+
+      <h2 class="feature-title green-text">
+        DOCTOR NOTES SECTION
+      </h2>
+
+      <div class="feature-description">
+        Doctor ke instructions store karne ka feature.
+      </div>
+
+      <h3 class="details-title">DETAILS</h3>
+
+      <ul>
+        <li>Doctor patient ke liye instructions add kar sakta hai.</li>
+        <li>Notes medicine wise ya general dono ho sakte hain.</li>
+        <li>Edit aur delete option available hai.</li>
+        <li>Firebase / Local Database support.</li>
+      </ul>
+
+      <h3 class="details-title">EXAMPLE NOTES</h3>
+
+      <ul>
+        <li>Take after breakfast</li>
+        <li>Avoid spicy food</li>
+        <li>Take with plenty of water</li>
+        <li>Do not skip any dose</li>
+      </ul>
+
+    </div>
+
+    <div class="right-section">
+
+      <div class="mobile-preview">
+        <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png">
+      </div>
+
+      <div class="benefits">
+
+        <h3 class="green-text">BENEFITS</h3>
+
+        <p>📝 Patient ko doctor ke instructions yaad rehte hain</p>
+        <p>📋 Treatment follow karna easy hota hai</p>
+        <p>💚 Health outcome better hota hai</p>
+
+      </div>
+
+      <div class="tech-used">
+
+        <h3 class="green-text">TECH USED</h3>
+
+        <p>
+          Text Storage in Firebase / Room DB
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Feature 3 -->
+
+  <div class="feature-box">
+
+    <div class="left-section">
+
+      <div class="feature-number blue">3</div>
+
+      <h2 class="feature-title blue-text">
+        DOCTOR CONTACT CARD
+      </h2>
+
+      <div class="feature-description">
+        Doctor ki details save karne ka feature.
+      </div>
+
+      <h3 class="details-title">DETAILS</h3>
+
+      <ul>
+        <li>Doctor name, number aur clinic details save hoti hain.</li>
+        <li>Emergency me doctor ko instantly contact kar sakte hain.</li>
+        <li>Multiple doctors add kar sakte hain.</li>
+        <li>Call, WhatsApp aur location support.</li>
+      </ul>
+
+      <h3 class="details-title">INCLUDES</h3>
+
+      <ul>
+        <li>Doctor Name</li>
+        <li>Phone Number</li>
+        <li>Clinic / Hospital Name</li>
+        <li>Address</li>
+        <li>Specialization</li>
+      </ul>
+
+    </div>
+
+    <div class="right-section">
+
+      <div class="mobile-preview">
+        <img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png">
+      </div>
+
+      <div class="benefits">
+
+        <h3 class="blue-text">BENEFITS</h3>
+
+        <p>📞 Emergency me turant help milti hai</p>
+        <p>👨‍⚕️ Communication easy hota hai</p>
+        <p>🤝 Doctor aur patient ke beech trust banta hai</p>
+
+      </div>
+
+      <div class="tech-used">
+
+        <h3 class="blue-text">TECH USED</h3>
+
+        <p>
+          Firebase Storage + Intent
+          (Call, WhatsApp, Maps)
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 Medicine Reminder App | Intelligent Medication Monitoring System
+  </footer>
+
+</body>
+</html>

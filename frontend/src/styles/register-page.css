@@ -1,0 +1,36 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--color-bg-page);
+  color: var(--color-text);
+}
+
+.register-page__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 28px clamp(14px, 4vw, 20px) max(56px, env(safe-area-inset-bottom, 0px));
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.register-page__back {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.register-page__back a {
+  color: var(--color-accent-strong);
+  text-decoration: none;
+}
+
+.register-page__back a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+meditrack.db
+var/
+
+# Secrets
+.env
+.env.*
+!.env.example

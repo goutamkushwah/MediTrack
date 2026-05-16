@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Page</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(to right,#dbeafe,#ffffff,#dcfce7);
+      padding:20px;
+    }
+
+    .register-container{
+      width:100%;
+      max-width:450px;
+      background:white;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .register-container h1{
+      text-align:center;
+      margin-bottom:25px;
+      color:#1e293b;
+    }
+
+    .role-select{
+      display:flex;
+      gap:15px;
+      margin-bottom:20px;
+    }
+
+    .role-select button{
+      flex:1;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:16px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .doctor-btn{
+      background:#2563eb;
+      color:white;
+    }
+
+    .doctor-btn:hover{
+      background:#1d4ed8;
+    }
+
+    .patient-btn{
+      background:#16a34a;
+      color:white;
+    }
+
+    .patient-btn:hover{
+      background:#15803d;
+    }
+
+    form input{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border:1px solid #cbd5e1;
+      border-radius:10px;
+      font-size:15px;
+    }
+
+    form input:focus{
+      outline:none;
+      border-color:#2563eb;
+    }
+
+    .register-btn{
+      width:100%;
+      padding:12px;
+      background:#0f172a;
+      color:white;
+      border:none;
+      border-radius:10px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .register-btn:hover{
+      background:#1e293b;
+    }
+
+    .login-link{
+      text-align:center;
+      margin-top:18px;
+      font-size:14px;
+      color:#475569;
+    }
+
+    .login-link a{
+      color:#2563eb;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .login-link a:hover{
+      text-decoration:underline;
+    }
+
+  </style>
+  <script>
+    (function () {
+      if (location.protocol === 'file:') {
+        document.addEventListener('DOMContentLoaded', function () {
+          var n = document.createElement('div');
+          n.setAttribute('role', 'alert');
+          n.style.cssText =
+            'margin:12px auto;max-width:720px;padding:12px 14px;background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;font:14px/1.5 system-ui,sans-serif;color:#92400e;';
+          n.innerHTML =
+            'This HTML file is not wired to the mediTrack API. <strong>Use the React app:</strong> open a terminal, run <code>cd frontend</code> then <code>npm run dev</code>, open the URL it prints (often <code>http://localhost:5173</code>), and use <strong>Register</strong> there. Start the API on port <code>5055</code> (see the project README).';
+          document.body.insertBefore(n, document.body.firstChild);
+        });
+        return;
+      }
+      var path = (location.pathname || '').replace(/\\/g, '/');
+      if (path.indexOf('register.html') !== -1) {
+        location.replace(location.origin + '/register');
+      }
+    })();
+  </script>
+
+</head>
+<body>
+
+  <p style="text-align:center;margin-bottom:16px;font-size:14px">
+    <a href="home.html" style="color:#2563eb">← Back to home</a>
+  </p>
+
+  <div class="register-container">
+
+    <h1>Create Account</h1>
+
+    <div class="role-select">
+      <button class="doctor-btn">Doctor</button>
+      <button class="patient-btn">Patient</button>
+    </div>
+
+    <form>
+
+      <input type="text" placeholder="Full Name" required>
+
+      <input type="email" placeholder="Email Address" required>
+
+      <input type="tel" placeholder="Mobile Number" required>
+
+      <input type="password" placeholder="Create Password" required>
+
+      <input type="password" placeholder="Confirm Password" required>
+
+      <button type="submit" class="register-btn">
+        Register Now
+      </button>
+
+    </form>
+
+    <div class="login-link">
+      Already have an account?
+      <a href="login.html">Login Here</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
